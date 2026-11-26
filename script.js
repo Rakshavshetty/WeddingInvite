@@ -71,15 +71,16 @@ if (weddingMusic && musicToggle) {
   startMusic();
 
   // Start music on the first interaction if autoplay was blocked
-  document.addEventListener("click", function (event) {
+  // Start music on the first visitor interaction
+document.addEventListener("click", function (event) {
     if (
-      !userPausedMusic &&
-      weddingMusic.paused &&
-      !event.target.closest("#musicToggle")
+        !userPausedMusic &&
+        weddingMusic.paused &&
+        !event.target.closest("#musicToggle")
     ) {
-      startMusic();
+        startMusic();
     }
-  }, { once: true });
+});
 
   // Music button
   musicToggle.addEventListener("click", function () {
@@ -114,6 +115,6 @@ if (openInvitationButton && invitationCover) {
 
     openInvitationButton.addEventListener("click", openInvitation);
 
-    setTimeout(openInvitation, 5000);
+    
 }
 
