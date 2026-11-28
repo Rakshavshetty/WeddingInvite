@@ -465,7 +465,7 @@ justify-content: center;
   position: relative;
   overflow: hidden;
   padding: 50px 20px;
-  background: #4b173b;
+  background: linear-gradient(135deg, #32101A, #541B2B 55%, #713448);
 
   border-left: 35px solid rgba(35, 8, 29, 0.35);
   border-right: 35px solid rgba(35, 8, 29, 0.35);
@@ -628,8 +628,8 @@ justify-content: center;
 
 .invitation-cover {
   transition: opacity 0.8s ease, visibility 0.8s ease;
-  border-left: 35px solid rgba(35, 8, 29, 0.35);
-border-right: 35px solid rgba(35, 8, 29, 0.35);
+  border-left: 35px solid rgba(50, 16, 26, 0.35);
+border-right: 35px solid rgba(50, 16, 26, 0.35);
 }
 
 .invitation-cover.cover-hidden {
